@@ -1,0 +1,293 @@
+
+/* General Page Settings */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Fixed Side Navigation */
+.side-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 150px;
+    height: 100%;
+    background-color: #222;
+    padding-top: 40px;
+    z-index: 1000;
+}
+
+.side-nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 18px 15px;
+}
+
+.side-nav a:hover {
+    background-color: #4CAF50;
+}
+
+/* Banner with Transparent Text */
+.banner {
+    margin-left: 150px;
+    height: 300px;
+    background-image:
+        linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
+        url("fitness-banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-align: center;
+}
+
+.banner h1 {
+    font-size: 42px;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 15px 25px;
+    margin: 0;
+}
+
+.banner p {
+    font-size: 18px;
+}
+
+/* Main Content */
+main {
+    margin-left: 150px;
+    padding: 25px;
+}
+
+section {
+    margin-bottom: 45px;
+}
+
+h2 {
+    color: #2E7D32;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* About Section */
+#about p {
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* Coach Profile Card */
+.profile-card {
+    max-width: 350px;
+    margin: auto;
+    background-color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.profile-card img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-card h3 {
+    color: #2E7D32;
+}
+
+.profile-card .title {
+    color: #777;
+    font-weight: bold;
+}
+
+.profile-card p {
+    line-height: 1.6;
+}
+
+/* Social Media Links */
+.social-links {
+    margin: 20px 0;
+}
+
+.social-links a {
+    display: inline-block;
+    color: #2E7D32;
+    text-decoration: none;
+    margin: 5px;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
+
+/* Contact Button */
+.contact-btn {
+    display: inline-block;
+    background-color: #2E7D32;
+    color: white;
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.contact-btn:hover {
+    background-color: #1B5E20;
+}
+
+/* Form Background Image */
+.form-background {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url("fitness-form.jpg");
+
+    background-size: cover;
+    background-position: center;
+    padding: 35px;
+    border-radius: 10px;
+}
+
+/* Registration Form Container */
+.form-container {
+    max-width: 500px;
+    margin: auto;
+    padding: 25px;
+    background-color: rgba(255,255,255,0.95);
+    border-radius: 10px;
+}
+
+.form-container h3 {
+    text-align: center;
+    color: #2E7D32;
+}
+
+/* Form Labels and Inputs */
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Progress Bar */
+.progress-container {
+    width: 100%;
+    height: 22px;
+    background-color: #ddd;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0%;
+    background-color: #4CAF50;
+    transition: width 0.3s ease;
+}
+
+#progressText {
+    text-align: center;
+    font-weight: bold;
+}
+
+#progressMessage {
+    text-align: center;
+    color: #2E7D32;
+    font-weight: bold;
+}
+
+/* Submit Button */
+form button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #2E7D32;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #1B5E20;
+}
+
+/* Footer */
+footer {
+    margin-left: 150px;
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Responsive Design for Screens Below 768px */
+@media screen and (max-width: 767px) {
+
+    .side-nav {
+        width: 100px;
+    }
+
+    .side-nav a {
+        font-size: 12px;
+        padding: 15px 8px;
+    }
+
+    .banner,
+    main,
+    footer {
+        margin-left: 100px;
+    }
+
+    .banner {
+        height: 230px;
+    }
+
+    .banner h1 {
+        font-size: 25px;
+    }
+
+    .banner p {
+        font-size: 14px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .form-background {
+        padding: 15px;
+    }
+
+    .form-container {
+        padding: 15px;
+    }
+}
